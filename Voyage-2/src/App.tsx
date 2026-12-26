@@ -1,16 +1,10 @@
-import Buttons from './components/Buttons';
-import Alert from './components/Alert';
-import {useState} from 'react';
+import Exercise2 from './components/Exercise2';
 
 function App() {
-  const [alertVisible, setAlertVisible] = useState(false);
   return (    
     <>
     <div>
-      { alertVisible && <Alert>Close</Alert>}
-      <Buttons color = 'primary' onClick = {() => setAlertVisible(true)}>
-        Yay Button
-      </Buttons>
+      <Exercise2/>
     </div>
     </>
   )
