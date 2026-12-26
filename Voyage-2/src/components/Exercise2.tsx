@@ -21,7 +21,7 @@ function Exercise2() {
             setCount(count+5);
             setCountText('Maybe slow down? Your Current Count Is: ' + count);
         } else if (count >= 100) {
-            setCount(count+5);
+            setCount(count);
             setCountText('You crossed the threshhold, the alert is broken... Your Current Count Is: ' + count);
             setAlertVisibility(false);
         }

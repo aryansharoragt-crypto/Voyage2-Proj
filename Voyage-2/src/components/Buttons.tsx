@@ -4,7 +4,7 @@ import { ReactNode } from 'react';
 interface Props {
     children: ReactNode;
     onClick: () => void;
-    color?: string;
+    color: string;
 }
 
 function Buttons({children, onClick, color}: Props) {
